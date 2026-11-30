@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Quiz Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Online Quiz Application</h1>
+    </header>
+
+    <main>
+        <h2>Test Your Knowledge!</h2>
+        <p>Select one answer for each question and click Submit Quiz.</p>
+
+        <form id="quizForm">
+            <div id="questions"></div>
+
+            <button type="submit" id="submitBtn">Submit Quiz</button>
+        </form>
+
+        <div id="result" aria-live="polite"></div>
+        <button type="button" id="restartBtn" hidden>Restart Quiz</button>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
